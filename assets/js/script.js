@@ -370,6 +370,19 @@ function initContactForm() {
         return;
       }
 
+      if (res.status >= 500 && result.error) {
+        if (submitBtn) {
+          submitBtn.textContent = originalBtnText;
+          submitBtn.disabled = false;
+        }
+        status.className = "form-status is-visible form-status--error";
+        status.innerHTML = `
+          <div><strong>Email delivery issue:</strong> ${escapeHtml(result.error)}</div>
+          ${buildChannelActions(payload)}
+        `;
+        return;
+      }
+
       if (!res.ok) {
         throw new Error("endpoint-unavailable");
       }

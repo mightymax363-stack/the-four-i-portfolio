@@ -32,7 +32,7 @@ module.exports = async function handler(req, res) {
     if (emailResult.configured && !emailResult.sent) {
       return res.status(502).json({
         ok: false,
-        error: "Email delivery service temporarily unavailable. Please use WhatsApp or direct email below."
+        error: emailResult.error || "Email delivery service temporarily unavailable. Please use WhatsApp or direct email below."
       });
     }
 
