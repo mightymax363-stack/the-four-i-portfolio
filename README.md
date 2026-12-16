@@ -51,7 +51,7 @@ the four i/
 ## Run Locally
 
 ```bash
-npm start
+npm run local
 ```
 
 Open http://localhost:8080. Local form submissions save to `data/leads.json` and analytics counts save to `data/analytics.json`.

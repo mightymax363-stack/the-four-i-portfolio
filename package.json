@@ -4,8 +4,7 @@
   "private": true,
   "description": "The Four I - Digital Solutions Studio website with Vercel serverless contact and analytics endpoints.",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node server.js"
+    "local": "node server.js"
   },
   "engines": {
     "node": ">=18.0.0"
