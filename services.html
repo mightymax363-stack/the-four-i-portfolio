@@ -3,36 +3,44 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Services &mdash; The Four I | Websites, Apps, Portfolios &amp; Social Growth</title>
+  <meta name="theme-color" content="#080808" />
+  <title>Services &amp; Pricing &mdash; The Four I | Digital Solutions Studio</title>
   <meta
     name="description"
-    content="Explore website development, app development, portfolio building, LinkedIn & Instagram management, and digital services from The Four I studio."
+    content="Explore website design, website development, e-commerce development, custom web applications, website maintenance, and transparent starting prices from ₹1,999."
   />
+  <link rel="canonical" href="https://the-four-i-portfolio.vercel.app/services.html" />
   <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg" />
   <link rel="apple-touch-icon" href="assets/images/the-four-i-logo.jpg" />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://the-four-i-portfolio.vercel.app/services.html" />
   <meta property="og:site_name" content="The Four I &mdash; Digital Solutions Studio" />
-  <meta property="og:title" content="Services &amp; Packages &mdash; The Four I Digital Solutions Studio" />
+  <meta property="og:title" content="Services &amp; Pricing &mdash; The Four I Digital Solutions Studio" />
   <meta
     property="og:description"
-    content="Website development, app development, portfolio building, LinkedIn &amp; Instagram growth, and transparent turnaround packages."
+    content="Website design, development, e-commerce, custom web apps, maintenance, and transparent starting prices."
   />
-  <meta property="og:image" content="assets/images/the-four-i-logo.jpg" />
+  <meta property="og:image" content="https://the-four-i-portfolio.vercel.app/assets/images/the-four-i-logo.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="assets/images/the-four-i-logo.jpg" />
+  <meta name="twitter:image" content="https://the-four-i-portfolio.vercel.app/assets/images/the-four-i-logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
-<body>
-  <header class="site-header">
+<body data-page="services">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
     <div class="container nav-bar">
-      <a href="index.html" class="brand" aria-label="The Four I Home">
-        <img src="assets/images/logo.svg" alt="The Four I logo" class="brand-mark" width="38" height="38" loading="lazy" decoding="async" />
+      <a href="index.html" class="brand magnetic" aria-label="The Four I Home">
+        <img src="assets/images/logo.svg" alt="The Four I logo" class="brand-mark" width="38" height="38" decoding="async" />
         <span class="brand-text">
           <span class="brand-name">The Four I</span>
           <span class="brand-tag">Chaos Meets Passion</span>
@@ -43,200 +51,232 @@
           <li><a href="index.html" class="nav-link">Home</a></li>
           <li><a href="about.html" class="nav-link">About</a></li>
           <li><a href="services.html" class="nav-link is-active">Services</a></li>
-          <li><a href="founders.html" class="nav-link">Founders</a></li>
+          <li><a href="index.html#work" class="nav-link">Work</a></li>
           <li><a href="contact.html" class="nav-link">Contact</a></li>
         </ul>
       </nav>
       <div class="nav-actions">
-        <a href="contact.html" class="btn btn--primary btn--sm">Start a Project</a>
-        <button id="hamburgerBtn" class="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+        <a href="contact.html" class="btn btn--primary btn--sm magnetic">Start a Project <span class="btn-arrow" aria-hidden="true">&rarr;</span></a>
+        <button id="hamburgerBtn" class="hamburger" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileMenu">
           <span></span><span></span><span></span>
         </button>
       </div>
     </div>
   </header>
 
-  <div id="mobileMenu" class="mobile-menu" aria-label="Mobile Navigation">
+  <div id="mobileMenu" class="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile Navigation" aria-hidden="true">
     <ul class="mobile-nav-list">
-      <li><a href="index.html" class="mobile-nav-link">Home</a></li>
-      <li><a href="about.html" class="mobile-nav-link">About</a></li>
-      <li><a href="services.html" class="mobile-nav-link is-active">Services</a></li>
-      <li><a href="founders.html" class="mobile-nav-link">Founders</a></li>
-      <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+      <li><a href="index.html" class="mobile-nav-link" data-index="01">Home</a></li>
+      <li><a href="about.html" class="mobile-nav-link" data-index="02">About</a></li>
+      <li><a href="services.html" class="mobile-nav-link is-active" data-index="03">Services</a></li>
+      <li><a href="index.html#work" class="mobile-nav-link" data-index="04">Work</a></li>
+      <li><a href="contact.html" class="mobile-nav-link" data-index="05">Contact</a></li>
     </ul>
     <div class="mobile-menu-footer">
-      <a href="tel:+919080996671" class="btn btn--beige">Call: +91 9080996671</a>
-      <a href="https://wa.me/919080996671" target="_blank" rel="noopener noreferrer" class="btn btn--outline-light">WhatsApp Studio</a>
-      <a href="mailto:thefouri404@gmail.com" class="btn btn--outline-light">thefouri404@gmail.com</a>
+      <span class="mobile-menu-label">Direct Studio Desk</span>
+      <a href="https://wa.me/919080996671" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--full">WhatsApp Studio</a>
+      <a href="tel:+919080996671" class="btn btn--outline btn--full">Call: +91 9080996671</a>
+      <a href="mailto:thefouri404@gmail.com" class="btn btn--outline btn--full">thefouri404@gmail.com</a>
     </div>
   </div>
 
-  <main>
+  <main id="main-content">
     <section class="page-banner">
       <div class="container reveal">
-        <span class="eyebrow">Capabilities</span>
+        <span class="eyebrow">Capabilities &amp; Packages</span>
         <h1 class="page-banner-title">Services built to <em>ship, stand out &amp; scale</em>.</h1>
         <p class="section-lead">
-          From bespoke websites and applications to personal portfolios and LinkedIn/Instagram growth, every service is led directly by our founders.
+          From bespoke websites and e-commerce storefronts to custom web applications and ongoing maintenance, every deliverable is crafted for speed and impact.
         </p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <div class="services-grid services-grid--auto">
-          <article id="web" class="service-card service-card--light reveal">
-            <span class="service-num">01 / Website Development</span>
+        <div class="services-grid">
+          <article id="design" class="service-card spotlight-card reveal">
+            <span class="service-num">01 / Design</span>
+            <h2 class="service-title">Website Design</h2>
+            <p class="service-desc">
+              Editorial UI/UX design crafted around your brand identity, modern typography, and conversion goals &mdash; never generic templates.
+            </p>
+            <ul class="service-list">
+              <li>Custom design systems &amp; typography</li>
+              <li>Mobile-first responsive layouts</li>
+              <li>Motion direction &amp; micro-interactions</li>
+            </ul>
+            <a href="contact.html?service=Website+Design" class="btn btn--primary btn--sm" style="margin-top:0.6rem;">Inquire About Design &rarr;</a>
+          </article>
+
+          <article id="web" class="service-card spotlight-card reveal">
+            <span class="service-num">02 / Development</span>
             <h2 class="service-title">Website Development</h2>
             <p class="service-desc">
-              Editorial studio sites, SaaS landing pages, and brand templates engineered with clean HTML5, CSS3, and modern JavaScript.
+              High-performance responsive websites built with clean HTML5, CSS3, and modern JavaScript &mdash; ready for SEO and fast loading.
             </p>
             <ul class="service-list">
-              <li>Custom responsive UI &amp; mobile drawers</li>
-              <li>Smooth scroll &amp; motion choreography</li>
-              <li>Booking, WhatsApp &amp; form integrations</li>
+              <li>Semantic code &amp; smooth scroll motion</li>
+              <li>Forms, WhatsApp &amp; Google Maps</li>
+              <li>Vercel deployment &amp; QA testing</li>
             </ul>
-            <a href="contact.html?service=Website+Development" class="btn btn--primary btn--sm" style="margin-top:0.75rem;">Inquire About Web &rarr;</a>
+            <a href="contact.html?service=Website+Development" class="btn btn--primary btn--sm" style="margin-top:0.6rem;">Inquire About Web &rarr;</a>
           </article>
 
-          <article id="apps" class="service-card service-card--light reveal">
-            <span class="service-num">02 / App Development</span>
-            <h2 class="service-title">App Development</h2>
+          <article id="ecommerce" class="service-card spotlight-card reveal">
+            <span class="service-num">03 / Commerce</span>
+            <h2 class="service-title">E-commerce Development</h2>
             <p class="service-desc">
-              Functional web and mobile applications built with practical product scoping, fast interfaces, and AI-assisted features.
+              Online stores designed for seamless browsing and purchasing with product catalogues, carts, admin controls, and payment gateways.
             </p>
             <ul class="service-list">
-              <li>MVP architecture &amp; rapid prototyping</li>
-              <li>Clean UI states &amp; API integrations</li>
-              <li>AI workflows &amp; smart automations</li>
+              <li>Product catalogue &amp; cart system</li>
+              <li>Order &amp; inventory dashboard</li>
+              <li>Payment gateway integration</li>
             </ul>
-            <a href="contact.html?service=App+Development" class="btn btn--primary btn--sm" style="margin-top:0.75rem;">Inquire About Apps &rarr;</a>
+            <a href="contact.html?service=E-commerce+Development" class="btn btn--primary btn--sm" style="margin-top:0.6rem;">Inquire About E-commerce &rarr;</a>
           </article>
 
-          <article id="portfolios" class="service-card service-card--light reveal">
-            <span class="service-num">03 / Portfolio Building</span>
-            <h2 class="service-title">Portfolio Building</h2>
+          <article id="apps" class="service-card spotlight-card reveal">
+            <span class="service-num">04 / Applications</span>
+            <h2 class="service-title">Custom Web Applications</h2>
             <p class="service-desc">
-              Standout personal portfolios for developers, designers, and students &mdash; from minimalist editorial to futuristic glassmorphic 3D showcases.
+              Dynamic web applications with database integration, authentication, dashboards, booking flows, and intelligent AI workflows.
             </p>
             <ul class="service-list">
-              <li>Interactive project &amp; case-study cards</li>
-              <li>Custom animations &amp; personal branding</li>
-              <li>Recruiter &amp; client conversion flows</li>
+              <li>Database &amp; API architecture</li>
+              <li>Admin dashboards &amp; logins</li>
+              <li>Booking / enquiry management</li>
             </ul>
-            <a href="contact.html?service=Portfolio+Building" class="btn btn--primary btn--sm" style="margin-top:0.75rem;">Build My Portfolio &rarr;</a>
+            <a href="contact.html?service=Custom+Web+Applications" class="btn btn--primary btn--sm" style="margin-top:0.6rem;">Discuss Web App &rarr;</a>
           </article>
 
-          <article id="social" class="service-card service-card--light reveal">
-            <span class="service-num">04 / Social Media Management</span>
-            <h2 class="service-title">Social Media Management</h2>
+          <article id="maintenance" class="service-card spotlight-card reveal">
+            <span class="service-num">05 / Support</span>
+            <h2 class="service-title">Website Maintenance</h2>
             <p class="service-desc">
-              Focused LinkedIn and Instagram brand management that builds credibility, sharp visual presence, and consistent inbound attention.
+              Ongoing care to keep your site updated, responsive, secure, and fast long after launch day.
             </p>
             <ul class="service-list">
-              <li>LinkedIn authority &amp; founder positioning</li>
-              <li>Instagram visual identity &amp; reels/carousels</li>
-              <li>Content calendars &amp; growth tracking</li>
+              <li>Content &amp; visual updates</li>
+              <li>Bug fixes &amp; mobile QA checks</li>
+              <li>Performance &amp; uptime assistance</li>
             </ul>
-            <a href="contact.html?service=Social+Media+Management" class="btn btn--primary btn--sm" style="margin-top:0.75rem;">Grow My Socials &rarr;</a>
+            <a href="contact.html?service=Website+Maintenance" class="btn btn--primary btn--sm" style="margin-top:0.6rem;">Request Maintenance &rarr;</a>
           </article>
 
-          <article id="digital" class="service-card service-card--light reveal">
-            <span class="service-num">05 / Digital Services</span>
-            <h2 class="service-title">Digital Services</h2>
+          <article id="portfolios" class="service-card spotlight-card reveal">
+            <span class="service-num">Add-On / Brand</span>
+            <h2 class="service-title">Portfolios &amp; Social Growth</h2>
             <p class="service-desc">
-              End-to-end digital problem solving &mdash; redesigning outdated sites, setting up AI workflows, and polishing launch assets.
+              Personal developer/creator portfolios and focused LinkedIn &amp; Instagram growth support to amplify your digital presence.
             </p>
             <ul class="service-list">
-              <li>UX/UI audits &amp; speed optimization</li>
-              <li>AI tool &amp; workflow setup</li>
-              <li>Custom brand &amp; deck collateral</li>
+              <li>Bespoke portfolio showcases</li>
+              <li>LinkedIn &amp; Instagram positioning</li>
+              <li>SEO previews &amp; launch support</li>
             </ul>
-            <a href="contact.html?service=Digital+Services" class="btn btn--primary btn--sm" style="margin-top:0.75rem;">Explore Digital Services &rarr;</a>
+            <a href="contact.html?service=Portfolio+Building" class="btn btn--outline btn--sm" style="margin-top:0.6rem;">Explore Add-Ons &rarr;</a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Starter Packages & Turnaround -->
-    <section id="packages" class="section section--cream-alt">
+    <section id="pricing" class="section section--surface">
       <div class="container">
         <div class="section-header reveal">
           <div>
-            <span class="eyebrow">Starter Packages</span>
-            <h2 class="section-title">Clear scope, <em>predictable turnaround</em>.</h2>
+            <span class="eyebrow">Starting Packages</span>
+            <h2 class="section-title">Clear scope, <em>transparent starting prices</em>.</h2>
           </div>
           <p class="section-lead">
-            Every engagement includes direct founder collaboration and student-friendly startup scoping. Pick a starting track below.
+            Select a package below to pre-fill your project enquiry form.
           </p>
         </div>
 
-        <div class="packages-grid">
-          <article class="package-card reveal">
-            <span class="package-badge">5&ndash;7 Days Turnaround</span>
-            <h3 class="service-title">Portfolio Launch</h3>
-            <p class="package-meta">For Students, Developers &amp; Creators</p>
-            <p class="service-desc">
-              Custom personal site showcasing your projects, skills, and direct recruiter or client contact flow.
-            </p>
-            <ul class="service-list">
-              <li>Custom responsive UI + smooth animations</li>
-              <li>Project showcase &amp; contact form setup</li>
-              <li>SEO meta tags &amp; mobile polish</li>
+        <div class="pricing-grid">
+          <article class="price-card spotlight-card reveal">
+            <span class="price-badge">Starter</span>
+            <h3 class="price-name">Basic Website</h3>
+            <div class="price-amount-wrap">
+              <span class="price-prefix">Starting at</span>
+              <div class="price-amount">₹1,999</div>
+            </div>
+            <ul class="price-list">
+              <li>Up to 3 pages</li>
+              <li>Mobile responsive</li>
+              <li>Basic design</li>
+              <li>WhatsApp integration</li>
+              <li>Contact information</li>
             </ul>
-            <a
-              href="contact.html?service=Portfolio+Building&amp;package=Portfolio+Launch"
-              class="btn btn--outline btn--sm"
-              style="margin-top:auto;"
-              data-track="pkg-portfolio"
-            >
-              Request Portfolio Launch &rarr;
-            </a>
+            <a href="contact.html?service=Website+Development&amp;package=Basic+Website&amp;budget=basic" class="btn btn--outline btn--full magnetic" data-track="pkg-basic">Enquire Now &rarr;</a>
           </article>
 
-          <article class="package-card package-card--featured reveal">
-            <span class="package-badge">10&ndash;14 Days Turnaround</span>
-            <h3 class="service-title">Startup Web / App MVP</h3>
-            <p class="package-meta">Most Popular &bull; Founders &amp; Businesses</p>
-            <p class="service-desc">
-              Multi-page website or functional MVP web application engineered with AI workflows and lead capture.
-            </p>
-            <ul class="service-list">
-              <li>Multi-page architecture &amp; interactive UI</li>
-              <li>Form backend + WhatsApp / Email routing</li>
-              <li>Social preview tags &amp; performance optimization</li>
+          <article class="price-card price-card--featured spotlight-card reveal">
+            <span class="price-badge">Most Popular</span>
+            <h3 class="price-name">Business Website</h3>
+            <div class="price-amount-wrap">
+              <span class="price-prefix">Starting at</span>
+              <div class="price-amount">₹3,999</div>
+            </div>
+            <ul class="price-list">
+              <li>Up to 5 pages</li>
+              <li>Premium responsive design</li>
+              <li>Contact form</li>
+              <li>WhatsApp integration</li>
+              <li>Google Maps</li>
+              <li>Basic SEO</li>
             </ul>
-            <a
-              href="contact.html?service=Website+Development&amp;package=Startup+Web+MVP"
-              class="btn btn--beige btn--sm"
-              style="margin-top:auto;"
-              data-track="pkg-startup"
-            >
-              Start Startup Build &rarr;
-            </a>
+            <a href="contact.html?service=Website+Development&amp;package=Business+Website&amp;budget=business" class="btn btn--primary btn--full magnetic" data-track="pkg-business">Start Business Site &rarr;</a>
           </article>
 
-          <article class="package-card reveal">
-            <span class="package-badge">Monthly Sprint</span>
-            <h3 class="service-title">LinkedIn &amp; Instagram Growth</h3>
-            <p class="package-meta">For Personal Brands &amp; Early Startups</p>
-            <p class="service-desc">
-              Consistent storytelling, carousel design, and founder positioning engineered to drive inbound leads.
-            </p>
-            <ul class="service-list">
-              <li>Profile optimization &amp; visual templates</li>
-              <li>Monthly content calendar &amp; copywriting</li>
-              <li>Engagement cadence &amp; growth review</li>
+          <article class="price-card spotlight-card reveal">
+            <span class="price-badge">Scalable</span>
+            <h3 class="price-name">Dynamic Website</h3>
+            <div class="price-amount-wrap">
+              <span class="price-prefix">Starting at</span>
+              <div class="price-amount">₹6,999</div>
+            </div>
+            <ul class="price-list">
+              <li>Database integration</li>
+              <li>Admin dashboard</li>
+              <li>Login functionality where required</li>
+              <li>Dynamic content</li>
+              <li>Booking or enquiry management</li>
             </ul>
-            <a
-              href="contact.html?service=Social+Media+Management&amp;package=Social+Growth+Sprint"
-              class="btn btn--outline btn--sm"
-              style="margin-top:auto;"
-              data-track="pkg-social"
-            >
-              Launch Growth Sprint &rarr;
-            </a>
+            <a href="contact.html?service=Custom+Web+Applications&amp;package=Dynamic+Website&amp;budget=dynamic" class="btn btn--outline btn--full magnetic" data-track="pkg-dynamic">Enquire Now &rarr;</a>
           </article>
+
+          <article class="price-card spotlight-card reveal">
+            <span class="price-badge">Commerce</span>
+            <h3 class="price-name">E-commerce Website</h3>
+            <div class="price-amount-wrap">
+              <span class="price-prefix">Starting at</span>
+              <div class="price-amount">₹9,999+</div>
+            </div>
+            <ul class="price-list">
+              <li>Product catalogue</li>
+              <li>Shopping cart</li>
+              <li>Order management</li>
+              <li>Admin dashboard</li>
+              <li>Payment gateway integration</li>
+            </ul>
+            <a href="contact.html?service=E-commerce+Development&amp;package=E-commerce+Website&amp;budget=ecommerce" class="btn btn--outline btn--full magnetic" data-track="pkg-ecommerce">Enquire Now &rarr;</a>
+          </article>
+        </div>
+
+        <div class="pricing-disclaimer reveal" role="note">
+          <div class="disclaimer-item">
+            <strong>Starting Prices</strong>
+            All figures above are starting prices for standard package scope.
+          </div>
+          <div class="disclaimer-item">
+            <strong>Domain &amp; Hosting</strong>
+            Domain registration and hosting are separately chargeable.
+          </div>
+          <div class="disclaimer-item">
+            <strong>Custom Quotations</strong>
+            Advanced requirements, custom integrations, or complex workflows require a custom quote.
+          </div>
         </div>
       </div>
     </section>
@@ -246,15 +286,15 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <a href="index.html" class="brand" style="margin-bottom:1rem;">
+          <a href="index.html" class="brand" style="margin-bottom:1.1rem;">
             <img src="assets/images/logo.svg" alt="The Four I logo" class="brand-mark" width="38" height="38" loading="lazy" decoding="async" />
             <span class="brand-text">
-              <span class="brand-name" style="color:var(--cream);">The Four I</span>
-              <span class="brand-tag" style="color:var(--beige);">Chaos Meets Passion</span>
+              <span class="brand-name">The Four I</span>
+              <span class="brand-tag">Chaos Meets Passion</span>
             </span>
           </a>
-          <p style="font-size:0.92rem;color:var(--cream-muted);max-width:34ch;">
-            A student-founded digital solutions studio crafting websites, apps, portfolios, and social growth.
+          <p style="font-size:0.9rem;color:var(--text-secondary);max-width:34ch;line-height:1.7;">
+            A digital solutions studio crafting websites, e-commerce platforms, custom web applications, portfolios, and digital growth systems.
           </p>
         </div>
         <div>
@@ -262,38 +302,41 @@
           <ul class="footer-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About Studio</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="founders.html">Founders</a></li>
+            <li><a href="services.html">Services &amp; Pricing</a></li>
+            <li><a href="index.html#work">Selected Work</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
         <div>
           <h4 class="footer-heading">Services</h4>
           <ul class="footer-links">
+            <li><a href="services.html#design">Website Design</a></li>
             <li><a href="services.html#web">Website Development</a></li>
-            <li><a href="services.html#apps">App Development</a></li>
-            <li><a href="services.html#portfolios">Portfolio Building</a></li>
-            <li><a href="services.html#social">Social Media Management</a></li>
-            <li><a href="services.html#digital">Digital Services</a></li>
+            <li><a href="services.html#ecommerce">E-commerce Development</a></li>
+            <li><a href="services.html#apps">Custom Web Applications</a></li>
+            <li><a href="services.html#maintenance">Website Maintenance</a></li>
           </ul>
         </div>
         <div>
           <h4 class="footer-heading">Connect</h4>
           <ul class="footer-links">
-            <li><a href="tel:+919080996671">Phone: +91 9080996671</a></li>
             <li><a href="https://wa.me/919080996671" target="_blank" rel="noopener noreferrer">WhatsApp: +91 9080996671</a></li>
+            <li><a href="tel:+919080996671">Phone: +91 9080996671</a></li>
             <li><a href="mailto:thefouri404@gmail.com">thefouri404@gmail.com</a></li>
-            <li><a href="contact.html">Send a Project Brief</a></li>
+            <li><a href="contact.html">Send a Project Enquiry</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
         <span>&copy; <span class="js-year">2026</span> The Four I &mdash; Digital Solutions Studio. All rights reserved.</span>
-        <span>Built by lingeshwar.T &bull; yogeshwaran.G &bull; pranesh.S &bull; mohith.S</span>
+        <span>Chaos Meets Passion</span>
       </div>
     </div>
   </footer>
 
-  <script src="assets/js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
+  <script src="assets/js/script.js" defer></script>
 </body>
 </html>

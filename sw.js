@@ -4,7 +4,7 @@
    Cache-first for static CSS, JS, and compressed studio imagery.
    ========================================================================== */
 
-const CACHE_NAME = "thefouri-studio-v3";
+const CACHE_NAME = "thefouri-studio-v4";
 const STATIC_ASSETS = [
   "./assets/css/style.css",
   "./assets/js/script.js",

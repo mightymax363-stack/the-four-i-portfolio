@@ -2,6 +2,10 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "outputDirectory": ".",
+  "redirects": [
+    { "source": "/founders", "destination": "/about.html", "permanent": true },
+    { "source": "/founders.html", "destination": "/about.html", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/lib/(.*)", "destination": "/404.html" },
     { "source": "/package.json", "destination": "/404.html" }
